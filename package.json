@@ -1,7 +1,7 @@
 {
-  "name": "@remnawave/node",
+  "name": "@wardwave/node",
   "version": "3.4.6",
-  "private": false,
+  "private": true,
   "description": "WardNode for Wardwave",
   "homepage": "https://github.com/shashachkaaa/WardNode",
   "bugs": {
