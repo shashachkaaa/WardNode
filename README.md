@@ -1,8 +1,8 @@
-## Remnawave Node
+## WardNode
 
-Node for Remnawave Panel.
+Node for Wardwave Panel.
 
-Learn more about Remnawave Panel [here](https://docs.rw/).
+Based on [Remnawave](https://docs.rw/). Wardwave project: [documentation repository](https://github.com/shashachkaaa/Wardwave).
 
 # Contributors
 
