@@ -3,7 +3,7 @@ variable "TAG" {
 }
 
 variable "REGISTRIES" {
-    default = ["remnawave/node", "ghcr.io/remnawave/node"]
+    default = ["ghcr.io/shashachkaaa/wardnode"]
 }
 
 variable "VARIANTS" {

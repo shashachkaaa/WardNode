@@ -79,13 +79,13 @@ FROM node:24.22-trixie-slim
 
 ARG S6_OVERLAY_VERSION=3.2.3.2
 
-LABEL org.opencontainers.image.title="Remnawave Node"
-LABEL org.opencontainers.image.description="Remnawave Node with built-in XRay Core"
-LABEL org.opencontainers.image.url="https://github.com/remnawave/node"
-LABEL org.opencontainers.image.source="https://github.com/remnawave/node"
-LABEL org.opencontainers.image.vendor="Remnawave"
+LABEL org.opencontainers.image.title="WardNode"
+LABEL org.opencontainers.image.description="WardNode with built-in Xray-core"
+LABEL org.opencontainers.image.url="https://github.com/shashachkaaa/WardNode"
+LABEL org.opencontainers.image.source="https://github.com/shashachkaaa/WardNode"
+LABEL org.opencontainers.image.vendor="Wardwave"
 LABEL org.opencontainers.image.licenses="AGPL-3.0"
-LABEL org.opencontainers.image.documentation="https://docs.rw"
+LABEL org.opencontainers.image.documentation="https://github.com/shashachkaaa/Wardwave"
 
 WORKDIR /opt/app
 
