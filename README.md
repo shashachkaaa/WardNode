@@ -2,6 +2,8 @@
 
 [Установка и миграция с Remnawave на русском](INSTALL.ru.md)
 
+[Управление трафиком — квоты, скорость, баны и автоматизации](https://github.com/shashachkaaa/Wardwave/blob/main/docs/features/traffic.md)
+
 Node for Wardwave Panel.
 
 Based on [Remnawave](https://docs.rw/). Wardwave project: [documentation repository](https://github.com/shashachkaaa/Wardwave).

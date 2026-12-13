@@ -1,7 +1,7 @@
 import { Body, Controller, Get, Post, UseFilters, UseGuards } from '@nestjs/common';
 
-import { JwtDefaultGuard } from '@common/guards/jwt-guards';
 import { HttpExceptionFilter } from '@common/exception';
+import { JwtDefaultGuard } from '@common/guards/jwt-guards';
 import { errorHandler } from '@common/helpers';
 import { STATS_CONTROLLER, STATS_ROUTES } from '@libs/contracts/api/controllers/stats';
 
@@ -27,13 +27,19 @@ import {
 } from './dto';
 import { GetUserIpListRequestDto, GetUserIpListResponseDto } from './dto/get-user-ip-list.dto';
 import { GeocheckService } from './geocheck.service';
+import { ShapingService } from './shaping.service';
 import { StatsService } from './stats.service';
 
 @UseFilters(HttpExceptionFilter)
 @UseGuards(JwtDefaultGuard)
 @Controller(STATS_CONTROLLER)
 export class StatsController {
+    @Post('traffic-limits')
+    applyLimits(@Body() body: unknown) {
+        return this.shaping.apply(body);
+    }
     constructor(
+        private readonly shaping: ShapingService,
         private readonly statsService: StatsService,
         private readonly geocheckService: GeocheckService,
     ) {}

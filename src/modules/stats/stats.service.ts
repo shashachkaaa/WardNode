@@ -249,17 +249,19 @@ export class StatsService {
         }
     }
 
-    public async getUsersIpList(): Promise<TResult<GetUsersIpListResponseModel>> {
+    public async getUsersIpList(strict = false): Promise<TResult<GetUsersIpListResponseModel>> {
         try {
             const response = await this.xtlsSdk.stats.getUsersStats(false, false);
 
             if (!response.isOk || !response.data || !response.data.users) {
                 this.logger.error(response);
+                if (strict) throw new Error('Online IP statistics unavailable');
                 return ok(new GetUsersIpListResponseModel([]));
             }
 
             return ok(new GetUsersIpListResponseModel(response.data.users));
         } catch (error) {
+            if (strict) throw error;
             this.logger.error(error);
             return ok(new GetUsersIpListResponseModel([]));
         }

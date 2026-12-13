@@ -13,4 +13,6 @@ services:
         hard: 1048576
     environment:
       - NODE_PORT=2222
+      # Optional: set the dedicated external interface for traffic limits.
+      # - WARD_SHAPE_INTERFACE=eth0
       - SECRET_KEY=""
